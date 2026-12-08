@@ -1,0 +1,53 @@
+:root{--noite:#14040a;--vinho:#5a0f14;--vinho2:#85202a;--ouro:#f6bf45;--ouro2:#c98a12;--creme:#fff3d6;--papel:#fffaf0;--tinta:#2b1710;--verde:#2f7d3a;--pinho:#1f6b3a;--vermelho:#b3261e}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Nunito,system-ui,sans-serif;color:var(--creme);
+  background:radial-gradient(1.5px 1.5px at 15% 20%,#fff7 50%,transparent 51%),radial-gradient(2px 2px at 80% 12%,#fff8 50%,transparent 51%),radial-gradient(1.5px 1.5px at 60% 70%,#fff6 50%,transparent 51%),
+  radial-gradient(ellipse at 50% -10%,var(--vinho2),var(--vinho) 40%,var(--noite) 100%) fixed}
+.caixa{max-width:860px;margin:0 auto;padding:28px 16px 50px}
+[hidden]{display:none!important}
+h1{margin:0;font-family:Fraunces,serif;font-weight:800;font-size:1.5rem;color:var(--ouro)}
+.sub{margin:4px 0 0;opacity:.85;font-size:.92rem}
+
+.painel{background:var(--papel);color:var(--tinta);border-radius:20px;padding:22px;box-shadow:0 18px 40px rgba(0,0,0,.55);border-top:12px solid var(--vermelho)}
+#telaLogin{max-width:380px;margin:70px auto 0;text-align:center}
+#telaLogin h1{color:var(--vinho);font-size:1.4rem}
+#telaLogin .sub{color:#6a5646}
+.selinho{width:52px;height:52px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;background:var(--pinho);box-shadow:0 0 0 3px var(--ouro) inset}
+form{text-align:left;margin-top:18px}
+label{display:block;font-weight:800;margin-bottom:7px}
+input[type=text],input[type=password]{width:100%;padding:13px;font:inherit;color:var(--tinta);background:#fff;border:2px solid #e2d2ad;border-radius:12px}
+input:focus{outline:none;border-color:var(--vinho2);box-shadow:0 0 0 4px rgba(133,32,42,.15)}
+.btn{display:inline-block;width:100%;margin-top:14px;padding:13px;border:0;border-radius:12px;cursor:pointer;text-align:center;text-decoration:none;font:800 1rem Fraunces,serif;color:var(--noite);background:linear-gradient(180deg,#ffe08a,var(--ouro) 55%,var(--ouro2));box-shadow:0 4px 0 #8a5a08}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #8a5a08}
+.btn.peq{width:auto;margin:0;padding:9px 14px;font-size:.88rem}
+.btn.claro{background:rgba(255,243,214,.12);color:var(--creme);box-shadow:none;border:1px solid rgba(246,191,69,.5)}
+.erro{display:none;margin-top:12px;padding:10px 12px;border-radius:10px;background:#fde4e2;color:#8c1d18;font-weight:600;font-size:.9rem}
+.erro.on{display:block}
+.voltar{display:inline-block;margin-top:16px;color:var(--vinho2);font-size:.9rem}
+
+.topo{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.topo-btns{display:flex;gap:8px}
+
+.cartoes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.cartao{background:rgba(255,243,214,.1);border:1px solid rgba(246,191,69,.35);border-radius:16px;padding:14px 8px;text-align:center}
+.cartao b{display:block;font-family:Fraunces,serif;font-size:1.9rem;line-height:1;color:var(--ouro)}
+.cartao span{font-size:.82rem;opacity:.85}
+.cartao.wide{grid-column:1/-1}
+.cartao.s b{color:#7be08b}.cartao.n b{color:#ff8f87}
+
+.filtros{display:flex;flex-direction:column;gap:12px;margin-bottom:14px}
+.abas{display:flex;gap:6px;flex-wrap:wrap}
+.aba{padding:7px 14px;border-radius:999px;border:2px solid #e2d2ad;background:#fff;color:var(--tinta);font:800 .85rem Nunito,sans-serif;cursor:pointer}
+.aba.on{background:var(--vinho);border-color:var(--vinho);color:var(--ouro)}
+.tabela{max-height:56vh;overflow:auto;border:1px solid #e8d8b4;border-radius:12px;background:#fff}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th{position:sticky;top:0;background:#f6ead0;text-align:left;padding:10px;font-family:Fraunces,serif;font-size:.9rem}
+td{padding:10px;border-top:1px solid #f0e4c8;vertical-align:middle}
+.tag{display:inline-block;padding:2px 10px;border-radius:999px;color:#fff;font-size:.8rem;font-weight:800}
+.tag.sim{background:var(--verde)}.tag.nao{background:var(--vermelho)}
+.pago{width:22px;height:22px;accent-color:var(--verde);cursor:pointer}
+.apagar{border:1px solid #e4b8b2;border-radius:8px;background:#fff5f3;color:#9d211a;cursor:pointer;font:800 .78rem Nunito,sans-serif;padding:7px 9px;white-space:nowrap}
+.apagar:hover{background:#ffe5e1;border-color:#c94b40}
+.vazio{padding:26px;text-align:center;color:#8a7461}
+.rodape-lista{margin:10px 0 0;text-align:center;font-size:.82rem;color:#8a7461}
+@media(max-width:560px){.cartoes{grid-template-columns:repeat(2,1fr)}td,th{padding:8px 6px;font-size:.88rem}}

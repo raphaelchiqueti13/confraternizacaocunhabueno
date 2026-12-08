@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confraternização Cunha Bueno – Confirme sua participação</title>
+<meta name="description" content="Confirme sua participação na confraternização de fim de ano da Escola Antonio Sylvio da Cunha Bueno – 18/12.">
+<meta name="theme-color" content="#3a0a10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎄%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lobster&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+
+<!-- símbolos reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="azevinho" viewBox="0 0 64 54">
+      <path d="M32 30C19 8 2 14 6 30c4 8 18 7 26 0z" fill="#2f8f4e" stroke="#144626" stroke-width="2"/>
+      <path d="M32 30c13-22 30-16 26 0-4 8-18 7-26 0z" fill="#3aa05b" stroke="#144626" stroke-width="2"/>
+      <path d="M32 30C22 20 12 20 9 27M32 30c10-10 20-10 23-3" fill="none" stroke="#144626" stroke-width="1.4" opacity=".6"/>
+      <circle cx="26" cy="35" r="6.5" fill="#d7263d"/><circle cx="37" cy="37" r="6.5" fill="#e63950"/><circle cx="31" cy="44" r="6.5" fill="#c81e35"/>
+      <circle cx="24" cy="33" r="1.8" fill="#fff" opacity=".8"/><circle cx="35" cy="35" r="1.8" fill="#fff" opacity=".8"/><circle cx="29" cy="42" r="1.8" fill="#fff" opacity=".8"/>
+    </symbol>
+    <linearGradient id="gVerde" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8f4e"/><stop offset="1" stop-color="#0f3d20"/></linearGradient>
+  </defs>
+</svg>
+
+<canvas id="neve" aria-hidden="true"></canvas>
+
+<!-- guirlanda de pinheiro no topo -->
+<div class="guirlanda" aria-hidden="true">
+  <svg viewBox="0 0 1200 150" preserveAspectRatio="xMidYMin slice">
+    <g transform="translate(0,22)">
+      <path id="ramo" d="M-20 20 Q150 100 300 30 T600 30 T900 30 T1220 20" fill="none" stroke="#0f3d20" stroke-width="30" stroke-linecap="round"/>
+      <path d="M-20 20 Q150 100 300 30 T600 30 T900 30 T1220 20" fill="none" stroke="url(#gVerde)" stroke-width="24" stroke-linecap="round"/>
+      <path d="M-20 20 Q150 100 300 30 T600 30 T900 30 T1220 20" fill="none" stroke="#5fc27c" stroke-width="22" stroke-linecap="round" stroke-dasharray="2 8" opacity=".65"/>
+      <path d="M-20 16 Q150 96 300 26 T600 26 T900 26 T1220 16" fill="none" stroke="#7fd69a" stroke-width="12" stroke-linecap="round" stroke-dasharray="1.5 9" opacity=".5"/>
+      <g id="enfeites"></g>
+    </g>
+  </svg>
+</div>
+
+<div class="wrap">
+ <main>
+
+  <!-- placa -->
+  <header class="placa">
+    <span class="prego a"></span><span class="prego b"></span>
+    <svg class="azev esq" viewBox="0 0 64 54" aria-hidden="true"><use href="#azevinho"/></svg>
+    <svg class="azev dir" viewBox="0 0 64 54" aria-hidden="true"><use href="#azevinho"/></svg>
+    <p class="pre">Confraternização</p>
+    <h1>Cunha Bueno</h1>
+    <div class="filete"><i></i><span>🎄</span><i></i></div>
+    <p class="escola">Escola<b>Antonio Sylvio da Cunha Bueno</b></p>
+  </header>
+
+  <p class="lema">Vamos celebrar juntos<br>com muita alegria!</p>
+
+  <!-- churrasqueira -->
+  <div class="churras" role="img" aria-label="Ilustração de uma churrasqueira com carnes, linguiça e pão de alho">
+    <svg viewBox="0 0 560 230" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="fogo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffd23f"/><stop offset=".5" stop-color="#ff8a1f"/><stop offset="1" stop-color="#e5391b"/></linearGradient>
+        <linearGradient id="bife" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a4a2c"/><stop offset="1" stop-color="#5c2414"/></linearGradient>
+        <linearGradient id="ling" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b5532f"/><stop offset="1" stop-color="#6b2412"/></linearGradient>
+        <linearGradient id="frango" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3a04a"/><stop offset="1" stop-color="#a5601f"/></linearGradient>
+        <linearGradient id="pao" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d27a"/><stop offset="1" stop-color="#d49a3a"/></linearGradient>
+      </defs>
+      <g>
+        <path class="chama" fill="url(#fogo)" d="M20 230C10 190 40 180 34 150c26 25 28 55 16 80z"/>
+        <path class="chama" fill="url(#fogo)" d="M70 230C60 195 92 182 84 140c31 32 28 65 14 90z"/>
+        <path class="chama" fill="url(#fogo)" d="M130 230c-8-30 20-40 16-70 26 24 26 50 14 70z"/>
+        <path class="chama" fill="url(#fogo)" d="M190 230c-10-40 22-52 14-92 32 32 28 68 14 92z"/>
+        <path class="chama" fill="url(#fogo)" d="M255 230c-9-32 19-42 13-78 28 28 26 56 14 78z"/>
+        <path class="chama" fill="url(#fogo)" d="M315 230c-11-38 23-50 15-90 32 32 28 66 14 90z"/>
+        <path class="chama" fill="url(#fogo)" d="M380 230c-8-30 18-40 14-72 26 24 26 52 14 72z"/>
+        <path class="chama" fill="url(#fogo)" d="M440 230c-10-38 22-50 14-88 32 30 28 64 14 88z"/>
+        <path class="chama" fill="url(#fogo)" d="M500 230c-8-32 20-42 14-76 26 26 26 54 14 76z"/>
+      </g>
+      <g stroke="#1a0b06" stroke-width="5" stroke-linecap="round">
+        <line x1="14" y1="152" x2="546" y2="152"/><line x1="14" y1="164" x2="546" y2="164"/><line x1="14" y1="176" x2="546" y2="176"/>
+      </g>
+      <g transform="rotate(-6 120 125)">
+        <path d="M55 138C48 100 90 78 140 84c50 6 62 36 40 62-30 14-100 16-125-8z" fill="url(#bife)" stroke="#3a140a" stroke-width="3"/>
+        <g stroke="#2a0d06" stroke-width="5" stroke-linecap="round" opacity=".75"><line x1="78" y1="100" x2="110" y2="146"/><line x1="104" y1="92" x2="136" y2="150"/><line x1="130" y1="90" x2="162" y2="146"/></g>
+      </g>
+      <g transform="rotate(8 250 120)">
+        <path d="M205 134c-5-34 33-50 71-44 34 6 42 34 20 54-28 14-76 12-91-10z" fill="url(#frango)" stroke="#6a3a10" stroke-width="3"/>
+        <g stroke="#6a3a10" stroke-width="4" stroke-linecap="round" opacity=".6"><line x1="232" y1="104" x2="256" y2="146"/><line x1="258" y1="98" x2="282" y2="146"/></g>
+      </g>
+      <g transform="rotate(-10 410 110)">
+        <rect x="330" y="96" width="160" height="30" rx="15" fill="url(#ling)" stroke="#3a140a" stroke-width="3"/>
+        <g stroke="#2a0d06" stroke-width="4" stroke-linecap="round" opacity=".7"><line x1="360" y1="100" x2="372" y2="122"/><line x1="395" y1="100" x2="407" y2="122"/><line x1="430" y1="100" x2="442" y2="122"/><line x1="462" y1="100" x2="474" y2="122"/></g>
+      </g>
+      <g transform="rotate(5 420 138)">
+        <rect x="340" y="124" width="150" height="28" rx="14" fill="url(#ling)" stroke="#3a140a" stroke-width="3"/>
+        <g stroke="#2a0d06" stroke-width="4" stroke-linecap="round" opacity=".7"><line x1="372" y1="128" x2="383" y2="148"/><line x1="408" y1="128" x2="419" y2="148"/><line x1="444" y1="128" x2="455" y2="148"/></g>
+      </g>
+      <g transform="rotate(-4 510 120)">
+        <rect x="486" y="92" width="58" height="46" rx="12" fill="url(#pao)" stroke="#8a5a1a" stroke-width="3"/>
+        <g fill="#3e8f3a"><circle cx="500" cy="106" r="2.6"/><circle cx="516" cy="112" r="2.6"/><circle cx="530" cy="104" r="2.6"/><circle cx="508" cy="124" r="2.6"/><circle cx="526" cy="126" r="2.6"/></g>
+      </g>
+    </svg>
+    <div class="legenda">Tudo na brasa, com sabor de Natal</div>
+  </div>
+
+  <div class="destaques">
+    <div class="selo"><small>Dia</small><strong>18/12</strong></div>
+    <div class="selo valor"><small>Valor por pessoa</small><strong>R$ 100,00</strong></div>
+  </div>
+
+  <p class="conta-t" id="contaT">Faltam</p>
+  <div class="conta" id="conta">
+    <div><b id="cd">0</b><span>dias</span></div>
+    <div><b id="ch">0</b><span>horas</span></div>
+    <div><b id="cm">0</b><span>minutos</span></div>
+  </div>
+  <p class="social" id="social" hidden></p>
+
+  <div class="titulo"><i></i><h2>O que vem por aí</h2><i></i></div>
+  <section class="menu" aria-label="Cardápio">
+    <div class="grupo"><div class="ico">🥩</div><div><h3>Carnes</h3>
+      <ul><li>Contra filé</li><li>Frango (tulipa e sobrecoxa)</li><li>Linguiça</li></ul></div></div>
+    <div class="grupo"><div class="ico">🍚</div><div><h3>Acompanhamentos</h3>
+      <ul><li>Arroz à grega</li><li>Arroz branco</li><li>Salada verde</li><li>Maionese</li><li>Farofa</li><li>Berinjela</li><li>Salpicão</li><li>Macarrão frio</li><li>Pão de alho</li></ul></div></div>
+    <div class="grupo"><div class="ico">🍨</div><div><h3>Sobremesa</h3>
+      <ul><li>Açaí</li><li>Sorvete</li></ul></div></div>
+    <div class="grupo"><div class="ico">🥤</div><div><h3>Bebidas</h3>
+      <ul><li>Refrigerante convencional</li><li>Refrigerante light</li><li>Água</li><li>Sucos</li></ul></div></div>
+  </section>
+
+  <div class="titulo"><i></i><h2>Pagamento</h2><i></i></div>
+  <section class="pix" aria-label="Pagamento via Pix">
+    <p class="prazo">Pague via Pix até o dia <b>10/12</b></p>
+    <div class="chave">
+      <code id="chavePix">11966603490</code>
+      <button type="button" id="copiar">Copiar</button>
+    </div>
+    <small>Depois de pagar, envie o comprovante.</small>
+  </section>
+
+  <div class="titulo"><i></i><h2>Sua resposta</h2><i></i></div>
+  <section class="convite" id="convite" aria-labelledby="tConvite">
+    <div class="laco" aria-hidden="true"></div>
+    <div id="areaForm">
+      <div class="topo">
+        <div class="selinho">🎁</div>
+        <h2 id="tConvite">Confirme sua participação</h2>
+      </div>
+      <p class="sub">Leva menos de um minuto. Quem não puder ir também precisa responder.</p>
+      <hr class="tracejado">
+
+      <form id="form" novalidate>
+        <div class="campo">
+          <label for="nome">Seu nome completo</label>
+          <input type="text" id="nome" autocomplete="name" maxlength="80" placeholder="Ex.: Maria da Silva">
+        </div>
+
+        <div class="campo">
+          <span class="rotulo" id="rResp">Você vai participar?</span>
+          <div class="opcoes" role="radiogroup" aria-labelledby="rResp">
+            <label class="opcao"><input type="radio" name="resp" value="Sim"><span class="cartao sim"><span class="em">🎉</span>Sim, eu vou<small>Conto com vocês!</small></span></label>
+            <label class="opcao"><input type="radio" name="resp" value="Não"><span class="cartao nao"><span class="em">🙁</span>Não vou<small>Desta vez não</small></span></label>
+          </div>
+        </div>
+
+        <div class="aviso-pix" id="avisoPix">💸 <b>Lembre do Pix até 10/12</b> e do envio do comprovante.</div>
+
+        <button class="enviar" id="btn" type="submit">Enviar minha resposta</button>
+        <div class="msg-erro" id="erro" role="alert"></div>
+        <p class="nota">Mudou de ideia? É só responder de novo com o mesmo nome.</p>
+      </form>
+    </div>
+
+    <div id="pronto" hidden>
+      <div class="grande" id="pEmoji">🎉</div>
+      <h2 id="pTitulo">Resposta registrada!</h2>
+      <div class="nome" id="pNome"></div>
+      <p id="pTexto"></p>
+      <button class="link-outra" id="outra" type="button">Registrar outra pessoa</button>
+    </div>
+  </section>
+
+  <footer class="rodape">
+    <p>Feliz Natal e boas festas! 🎄</p>
+    <a href="/admin">Área da organização</a>
+  </footer>
+ </main>
+</div>
+
+<!-- chão nevado com pinheiros -->
+<div class="chao" aria-hidden="true">
+  <svg viewBox="0 0 800 190" preserveAspectRatio="xMidYMax meet">
+    <defs><linearGradient id="gNeve" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#cfd9ea"/></linearGradient></defs>
+    <g id="pinheiros"></g>
+    <path d="M0 150 Q120 110 260 140 T520 135 T800 140 V190 H0Z" fill="url(#gNeve)"/>
+    <path d="M0 170 Q200 140 400 165 T800 160 V190 H0Z" fill="#e8eef8"/>
+  </svg>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+# Render Free + banco remoto Turso Free. O banco não fica no disco efêmero do Render.
+services:
+  - type: web
+    name: confraternizacao-cunha-bueno
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/resumo
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TURSO_DATABASE_URL
+        sync: false
+      - key: TURSO_AUTH_TOKEN
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

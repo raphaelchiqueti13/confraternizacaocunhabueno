@@ -1,0 +1,16 @@
+{
+  "name": "confraternizacao-cunha-bueno",
+  "version": "1.1.0",
+  "description": "Confirmação de presença da confraternização de fim de ano da Escola Antonio Sylvio da Cunha Bueno",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "importar:csv": "node --env-file=.env importar-csv.js",
+    "dev": "node --env-file=.env --watch server.js"
+  },
+  "engines": { "node": ">=20.6" },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "express": "^4.21.2"
+  }
+}
